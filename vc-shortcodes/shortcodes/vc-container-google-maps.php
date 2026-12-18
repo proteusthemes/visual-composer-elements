@@ -56,6 +56,7 @@ if ( ! class_exists( 'PT_VC_Container_Google_Map' ) ) {
 					array(
 						'type'        => 'textfield',
 						'heading'     => _x( 'Latitude and longitude of the map center', 'backend', 'vc-elements-pt' ),
+						/* translators: 1: link to Google Maps, 2: link to a site that finds coordinates. */
 						'description' => sprintf( __( 'Get this from %s (right click on map and select What\'s here?) or %s. Latitude and longitude separated by comma.', 'vc-elements-pt' ), '<a href="https://maps.google.com/" target="_blank">Google Maps</a>', '<a href="http://www.findlatitudeandlongitude.com/" target="_blank">this site</a>' ),
 						'param_name'  => 'lat_long',
 						'value'       => '51.5862682,-0.3009941',
@@ -70,12 +71,17 @@ if ( ! class_exists( 'PT_VC_Container_Google_Map' ) ) {
 					),
 					array(
 						'type'        => 'dropdown',
+						/* translators: The map type. */
 						'heading'     => _x( 'Type', 'backend', 'vc-elements-pt' ),
 						'param_name'  => 'type',
 						'value'       => array(
+							/* translators: Google Maps map type. */
 							_x( 'Roadmap', 'backend', 'vc-elements-pt' )   => 'roadmap',
+							/* translators: Google Maps map type. */
 							_x( 'Satellite', 'backend', 'vc-elements-pt' ) => 'satellite',
+							/* translators: Google Maps map type. */
 							_x( 'Hybrid', 'backend', 'vc-elements-pt' )    => 'hybrid',
+							/* translators: Google Maps map type. */
 							_x( 'Terrain', 'backend', 'vc-elements-pt' )   => 'terrain',
 						),
 					),

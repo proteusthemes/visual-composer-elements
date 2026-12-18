@@ -49,6 +49,7 @@ if ( ! class_exists( 'PT_VC_Testimonial' ) ) {
 			$params = array(
 				array(
 					'type'       => 'textarea',
+					/* translators: The testimonial's quoted text, not a price quote. */
 					'heading'    => _x( 'Quote', 'backend', 'vc-elements-pt' ),
 					'param_name' => 'quote',
 				),
