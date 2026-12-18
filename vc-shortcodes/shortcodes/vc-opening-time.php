@@ -21,6 +21,7 @@ if ( ! class_exists( 'PT_VC_Opening_Time' ) ) {
 				'title'      => '',
 				'days_hours' => 'opened|8:00|16:00,opened|11:00|19:00,opened|8:00|16:00,closed,opened|11:00|19:00,closed,closed',
 				'separator'  => ' - ',
+				/* translators: Shown for a day the business is closed. */
 				'closed'     => __( 'CLOSED', 'vc-elements-pt' ),
 				'text_below' => '',
 				), $atts );
@@ -84,6 +85,7 @@ if ( ! class_exists( 'PT_VC_Opening_Time' ) ) {
 						'type'        => 'textfield',
 						'heading'     => _x( 'Text used for closed days', 'backend', 'vc-elements-pt' ),
 						'param_name'  => 'closed',
+						/* translators: Shown for a day the business is closed. */
 						'value'       => _x( 'CLOSED', 'backend', 'vc-elements-pt' ),
 					),
 					array(

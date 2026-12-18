@@ -82,6 +82,7 @@ if ( ! class_exists( 'PT_VC_Featured_Page' ) ) {
 			if ( $this->fields['tag'] ) {
 				$params[] = array(
 					'type'       => 'textfield',
+					/* translators: A small label shown on the widget, not a post tag. */
 					'heading'    => _x( 'Tag', 'backend', 'vc-elements-pt' ),
 					'param_name' => 'tag',
 				);

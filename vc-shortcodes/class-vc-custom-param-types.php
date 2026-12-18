@@ -60,7 +60,7 @@ if ( ! class_exists( 'PT_VC_Custom_Param_Types' ) ) {
 			?>
 
 			<div class="select_fa_icon_bb_param_block">
-				<small><?php printf( __( 'Click on the icon below or manually select from the %s website', 'vc-elements-pt' ), '<a href="http://fontawesome.io/icons/" target="_blank">FontAwesome</a>' ); ?> </small>
+				<small><?php printf( /* translators: %s: link to the FontAwesome website. */ __( 'Click on the icon below or manually select from the %s website', 'vc-elements-pt' ), '<a href="http://fontawesome.io/icons/" target="_blank">FontAwesome</a>' ); ?> </small>
 				<input name="<?php echo esc_attr( $settings['param_name'] ); ?>" class="wpb_vc_param_value wpb-textinput js-icon-input <?php echo esc_attr( $settings['param_name'] ) . ' ' . esc_attr( $settings['type'] ); ?>_field" id="<?php echo esc_attr( $settings['param_name'] ); ?>" type="text" value="<?php echo esc_attr( $value ); ?>" />
 				<br>
 				<br>
